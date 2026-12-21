@@ -1,0 +1,10 @@
+# Labels prefixed with "blastradius." feed the impact engine.
+services:
+  shop-api:
+    build: .
+    ports:
+      - "127.0.0.1:5000:5000"
+    labels:
+      blastradius.exposure: public
+      blastradius.criticality: high
+      blastradius.owner: shop-team
