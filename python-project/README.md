@@ -49,4 +49,4 @@ Also: hardcoded secrets and an AWS key in `config.py`, `debug=True` on `0.0.0.0`
 ## Scan it
 
 Push this folder to its own GitHub repo, then give the scanner the repo URL, for example
-`https://github.com/<you>/vulnerable-python-app/tree/main`.
+`https://github.com/IRFAN02AHAMED/Vulnerable-projects/tree/dev`.

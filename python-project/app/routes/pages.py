@@ -1,4 +1,4 @@
-from flask import Blueprint, render_template, render_template_string, request
+from flask import Blueprint, jsonify, render_template, render_template_string, request
 
 bp = Blueprint("pages", __name__)
 
@@ -10,7 +10,7 @@ def index():
 
 @bp.route("/health")
 def health():
-    return {"status": "ok"}
+    return jsonify(status="ok")
 
 
 @bp.route("/hello")
